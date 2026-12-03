@@ -11,9 +11,9 @@ const pendudukRoute    = require('./routes/penduduk');
 const beritaRoute      = require('./routes/berita');
 const suratRoute       = require('./routes/surat');
 const pengaturanRoute  = require('./routes/pengaturan');
-const videoRoute = require('./routes/videoroute');
+const videoRoute = require('./routes/VideoRoute');
 const { wisataRouter, konsultasiRouter, anggaranRouter } = require('./routes/others');
-const pasarIkanRoute = require('./routes/pasarikanroute');
+const pasarIkanRoute = require('./routes/pasarIkanRoute');
 
 const app  = express();
 const PORT = process.env.PORT || 5000;
