@@ -24,7 +24,7 @@ export default function EditPasarIkan() {
   useEffect(() => {
     const fetchJualan = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/admin/pasar-ikan/${id}`)
+        const res = await axios.get(`https://sisdesa.alwaysdata.net/api/admin/pasar-ikan/${id}`)
         setFormData({
           nama_ikan: res.data.nama_ikan,
           kategori: res.data.kategori,
@@ -35,7 +35,7 @@ export default function EditPasarIkan() {
           no_whatsapp: res.data.no_whatsapp
         })
         if (res.data.foto) {
-          setPreviewFoto(`http://localhost:5000/uploads/${res.data.foto}`)
+          setPreviewFoto(`https://sisdesa.alwaysdata.net/uploads/${res.data.foto}`)
         }
       } catch (err) {
         console.error(err)
@@ -64,7 +64,7 @@ export default function EditPasarIkan() {
     if (fotoFile) data.append('foto', fotoFile)
 
     try {
-      const res = await axios.put(`http://localhost:5000/api/admin/pasar-ikan/${id}`, data, {
+      const res = await axios.put(`https://sisdesa.alwaysdata.net/api/admin/pasar-ikan/${id}`, data, {
         headers: { 'Content-Type': 'multipart/form-data' }
       })
       alert(res.data.message)

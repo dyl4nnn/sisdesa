@@ -31,7 +31,7 @@ export default function ProfilPage() {
     const timestamp = new Date().getTime()
     
     // Mengambil data lengkap profil dari backend index.js yang baru
-    axios.get(`http://localhost:5000/api/profil/video?t=${timestamp}`)
+    axios.get(`https://sisdesa.alwaysdata.net/api/profil/video?t=${timestamp}`)
       .then((res) => {
         const elapsedTime = Date.now() - startTime
         const remainingTime = Math.max(0, 500 - elapsedTime)

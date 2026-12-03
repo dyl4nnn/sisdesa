@@ -87,7 +87,7 @@ export function ListWisataPage() {
                  <div className={`h-40 bg-gradient-to-br ${grad} flex items-center justify-center text-6xl overflow-hidden`}>
   {w.foto ? (
     <img 
-      src={`http://localhost:5000/uploads/${w.foto}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${w.foto}`} 
       alt={w.nama} 
       className="w-full h-full object-cover" 
     />
@@ -195,7 +195,7 @@ export function DetailWisataPage() {
             <div className={`h-56 bg-gradient-to-br ${grad} flex items-center justify-center text-8xl rounded-2xl mb-5 overflow-hidden`}>
               {wisata.foto ? (
                 <img 
-                  src={`http://localhost:5000/uploads/${wisata.foto}`} 
+                  src={`https://sisdesa.alwaysdata.net/uploads/${wisata.foto}`} 
                   alt={wisata.nama} 
                   className="w-full h-full object-cover" 
                   onError={(e) => { e.target.style.display = 'none'; }}
@@ -283,7 +283,7 @@ export function DetailWisataPage() {
                    <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${GRAD_MAP[r.kategori] || 'from-slate-100 to-slate-300'} flex items-center justify-center text-2xl flex-shrink-0 overflow-hidden`}>
   {r.foto ? (
     <img 
-      src={`http://localhost:5000/uploads/${r.foto}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${r.foto}`} 
       alt={r.nama} 
       className="w-full h-full object-cover" 
     />

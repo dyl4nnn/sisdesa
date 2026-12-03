@@ -10,7 +10,7 @@ export default function VideoProfilDesa() {
     // 2. Mengambil data dari Backend saat komponen pertama kali dimuat (Mount)
     useEffect(() => {
         // CATATAN: Sesuaikan PORT 5000 dengan port backend Express Anda jika berbeda!
-        axios.get('http://localhost:5000/api/profil/video') 
+        axios.get('https://sisdesa.alwaysdata.net/api/profil/video') 
             .then((response) => {
                 // Menyimpan data dari MySQL ke dalam State React
                 setVideoData({

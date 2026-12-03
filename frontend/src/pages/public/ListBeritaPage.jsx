@@ -108,7 +108,7 @@ export default function ListBeritaPage() {
 <div className="w-full h-48 bg-slate-100 rounded-2xl overflow-hidden mb-3 flex items-center justify-center">
   {b.thumbnail?.startsWith('berita-') ? (
     <img 
-      src={`http://localhost:5000/uploads/${b.thumbnail}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${b.thumbnail}`} 
       alt={b.judul} 
       className="w-full h-full object-cover" 
     />

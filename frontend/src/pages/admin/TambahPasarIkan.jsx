@@ -43,7 +43,7 @@ export default function TambahPasarIkan() {
     }
 
     try {
-      const res = await axios.post('http://localhost:5000/api/admin/pasar-ikan', data, {
+      const res = await axios.post('https://sisdesa.alwaysdata.net/api/admin/pasar-ikan', data, {
         headers: { 'Content-Type': 'multipart/form-data' }
       })
       alert(res.data.message)

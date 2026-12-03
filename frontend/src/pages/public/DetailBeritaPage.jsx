@@ -51,7 +51,7 @@ export default function DetailBeritaPage() {
           <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden mb-6">
             <div className="h-64 bg-gradient-to-br from-slate-100 to-slate-300 flex items-center justify-center overflow-hidden">
               {berita.thumbnail?.startsWith('berita-') ? (
-                <img src={`http://localhost:5000/uploads/${berita.thumbnail}`} alt={berita.judul} className="w-full h-full object-cover" />
+                <img src={`https://sisdesa.alwaysdata.net/uploads/${berita.thumbnail}`} alt={berita.judul} className="w-full h-full object-cover" />
               ) : (
                 <span className="text-8xl">{berita.thumbnail || '📰'}</span>
               )}
@@ -90,7 +90,7 @@ export default function DetailBeritaPage() {
                 {related.map((r) => (
                   <Link key={r.id} to={`/berita/${r.id}`} className="flex gap-3 group hover:bg-slate-50 rounded-xl p-2 -m-2 transition">
                     <div className="w-14 h-14 rounded-xl bg-slate-100 flex items-center justify-center text-xl flex-shrink-0 overflow-hidden">
-                      {r.thumbnail?.startsWith('berita-') ? <img src={`http://localhost:5000/uploads/${r.thumbnail}`} className="w-full h-full object-cover" /> : (r.thumbnail || '📰')}
+                      {r.thumbnail?.startsWith('berita-') ? <img src={`https://sisdesa.alwaysdata.net/uploads/${r.thumbnail}`} className="w-full h-full object-cover" /> : (r.thumbnail || '📰')}
                     </div>
                     <div className="flex-1 min-w-0">
                       <p className="text-xs font-semibold text-slate-800 line-clamp-2 group-hover:text-desa-700 transition leading-snug">{r.judul}</p>

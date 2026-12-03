@@ -174,7 +174,7 @@ const handleImport = async (e) => {
     formData.append('file', file);
 
     try {
-        const response = await fetch('http://localhost:5000/api/penduduk/import', {
+        const response = await fetch('https://sisdesa.alwaysdata.net/api/penduduk/import', {
             method: 'POST',
             body: formData
         });

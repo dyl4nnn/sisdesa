@@ -20,7 +20,7 @@ export default function HeroVideo() {
 
     useEffect(() => {
         const timestamp = new Date().getTime();
-        axios.get(`http://localhost:5000/api/profil/video?t=${timestamp}`)
+        axios.get(`https://sisdesa.alwaysdata.net/api/profil/video?t=${timestamp}`)
             .then((response) => {
                 const rawUrl = response.data.url_embed;
                 console.log("=== API BERANDA: MEMPROSES BACKGROUND VIDEO ===");

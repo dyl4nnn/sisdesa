@@ -226,7 +226,7 @@ export default function WisataPage() {
                  <div className={`h-28 bg-gradient-to-br ${grad} flex items-center justify-center text-5xl relative overflow-hidden`}>
   {row.foto ? (
     <img 
-      src={`http://localhost:5000/uploads/${row.foto}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${row.foto}`} 
       alt={row.nama} 
       className="w-full h-full object-cover" 
     />

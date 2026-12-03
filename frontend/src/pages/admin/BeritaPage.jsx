@@ -55,7 +55,7 @@ function ArticlePreview({ data, onClose }) {
 <div className="w-full h-40 rounded-xl bg-slate-100 flex items-center justify-center overflow-hidden mb-4">
   {data.thumbnail?.startsWith('berita-') ? (
     <img 
-      src={`http://localhost:5000/uploads/${data.thumbnail}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${data.thumbnail}`} 
       alt={data.judul} 
       className="w-full h-full object-cover"
     />
@@ -300,7 +300,7 @@ const wordCount = (modal.data?.isi || "").trim().split(/\s+/).filter(Boolean).le
 <div className="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center text-2xl flex-shrink-0 overflow-hidden">
   {row.thumbnail?.startsWith('berita-') ? (
     <img 
-      src={`http://localhost:5000/uploads/${row.thumbnail}`} 
+      src={`https://sisdesa.alwaysdata.net/uploads/${row.thumbnail}`} 
       alt={row.judul} 
       className="w-full h-full object-cover"
       onError={(e) => { e.target.style.display = 'none'; }} 

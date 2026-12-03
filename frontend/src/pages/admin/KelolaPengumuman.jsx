@@ -14,7 +14,7 @@ export default function KelolaPengumuman() {
   const fetchPengumuman = () => {
     setFetching(true)
     const timestamp = new Date().getTime()
-    axios.get(`http://localhost:5000/api/public/pengumuman?t=${timestamp}`)
+    axios.get(`https://sisdesa.alwaysdata.net/api/public/pengumuman?t=${timestamp}`)
       .then((res) => setPengumuman(res.data || []))
       .catch((err) => console.error(err))
       .finally(() => setFetching(false))
@@ -31,7 +31,7 @@ export default function KelolaPengumuman() {
     setLoading(true)
 
     try {
-      const res = await axios.post('http://localhost:5000/api/admin/pengumuman', { judul, isi, kategori })
+      const res = await axios.post('https://sisdesa.alwaysdata.net/api/admin/pengumuman', { judul, isi, kategori })
       alert(res.data.message)
       setJudul('')
       setIsi('')
@@ -50,7 +50,7 @@ export default function KelolaPengumuman() {
     if (!confirm("Apakah Anda yakin ingin menghapus pengumuman ini?")) return
 
     try {
-      const res = await axios.delete(`http://localhost:5000/api/admin/pengumuman/${id}`)
+      const res = await axios.delete(`https://sisdesa.alwaysdata.net/api/admin/pengumuman/${id}`)
       alert(res.data.message)
       fetchPengumuman()
     } catch (err) {

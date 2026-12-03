@@ -13,7 +13,7 @@ export default function PasarIkanPage() {
   useEffect(() => {
     setLoading(true)
     const timestamp = new Date().getTime();
-    axios.get(`http://localhost:5000/api/public/pasar-ikan?t=${timestamp}`)
+    axios.get(`https://sisdesa.alwaysdata.net/api/public/pasar-ikan?t=${timestamp}`)
       .then((res) => {
         setProduk(res.data)
       })
@@ -128,7 +128,7 @@ export default function PasarIkanPage() {
                 {/* Bagian Foto / Gambar */}
                 <div className="h-44 bg-slate-100 flex items-center justify-center overflow-hidden relative">
                   {item.foto ? (
-                    <img src={`http://localhost:5000/uploads/${item.foto}`} alt={item.nama_ikan} className="w-full h-full object-cover" />
+                    <img src={`https://sisdesa.alwaysdata.net/uploads/${item.foto}`} alt={item.nama_ikan} className="w-full h-full object-cover" />
                   ) : (
                     <span className="text-5xl select-none">{getFallbackEmoji(item.kategori)}</span>
                   )}

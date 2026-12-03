@@ -261,9 +261,9 @@ function DetailModal({ data, onClose, onUpdate }) {
             {data.file_ktp && (
               <div className="mt-4 border-t border-slate-200 pt-3">
                 <p className="text-[10px] text-slate-400 font-semibold mb-2">Foto KTP (Verifikasi)</p>
-                <a href={`http://localhost:5000/${data.file_ktp}`} target="_blank" rel="noreferrer">
+                <a href={`https://sisdesa.alwaysdata.net/${data.file_ktp}`} target="_blank" rel="noreferrer">
                   <img 
-                    src={`http://localhost:5000/${data.file_ktp}`} 
+                    src={`https://sisdesa.alwaysdata.net/${data.file_ktp}`} 
                     alt="KTP Pemohon" 
                     className="w-full h-auto max-h-48 object-contain bg-slate-200 rounded border border-slate-300 hover:opacity-90 transition"
                   />

@@ -13,7 +13,7 @@ export default function KelolaPasarIkan() {
   const fetchJualan = async () => {
     try {
       setLoading(true)
-      const res = await axios.get('http://localhost:5000/api/admin/pasar-ikan')
+      const res = await axios.get('https://sisdesa.alwaysdata.net/api/admin/pasar-ikan')
       // Karena backend admin mengembalikan objek { data: rows }, kita ambil res.data.data
       setJualanList(res.data.data || [])
     } catch (err) {
@@ -32,7 +32,7 @@ export default function KelolaPasarIkan() {
   const handleDelete = async (id, nama) => {
     if (window.confirm(`Apakah Anda yakin ingin menghapus "${nama}"? Foto produk juga akan dihapus permanen.`)) {
       try {
-        const res = await axios.delete(`http://localhost:5000/api/admin/pasar-ikan/${id}`)
+        const res = await axios.delete(`https://sisdesa.alwaysdata.net/api/admin/pasar-ikan/${id}`)
         alert(res.data.message)
         fetchJualan() // Refresh daftar tabel setelah berhasil menghapus
       } catch (err) {
@@ -87,7 +87,7 @@ export default function KelolaPasarIkan() {
                       <td className="px-6 py-3">
                         {item.foto ? (
                           <img 
-                            src={`http://localhost:5000/uploads/${item.foto}`} 
+                            src={`https://sisdesa.alwaysdata.net/uploads/${item.foto}`} 
                             alt={item.nama_ikan} 
                             className="w-14 h-10 object-cover rounded-lg border border-slate-200 bg-slate-100"
                           />

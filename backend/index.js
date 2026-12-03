@@ -18,7 +18,7 @@ const pasarIkanRoute = require('./routes/pasarIkanRoute');
 const app  = express();
 const PORT = process.env.PORT || 5000;
 
-app.use(cors({ origin: 'http://localhost:5173', credentials: true }));
+app.use(cors({ origin: ['https://web.app', 'https:firebaseapp.com', 'http://localhost:5173'], credentials: true }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
@@ -152,7 +152,7 @@ app.use((err, req, res, next) => {
   res.status(500).json({ message: 'Server error', error: err.message });
 });
 
-app.listen(PORT, () => {
-  console.log(`🚀 Server berjalan di http://localhost:${PORT}`);
-  console.log(`📡 API ready di http://localhost:${PORT}/api`);
+const HOST = process.env.IP || '::';
+app.listen(PORT, HOST, () => {
+  console.log(`🚀 Server berjalan di ${PORT} pada host ${HOST}`);
 });

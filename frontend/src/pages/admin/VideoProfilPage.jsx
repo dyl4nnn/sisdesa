@@ -16,7 +16,7 @@ export default function VideoProfilPage() {
   // Memuat data lama dari database saat komponen dipasang
   useEffect(() => {
     setFetching(true)
-    axios.get('http://localhost:5000/api/profil/video')
+    axios.get('https://sisdesa.alwaysdata.net/api/profil/video')
       .then((res) => {
         if (res.data) {
           setUrlEmbed(res.data.url_embed || '')
@@ -40,7 +40,7 @@ export default function VideoProfilPage() {
 
     try {
       // 🌟 PERBAIKAN: url_peta sekarang resmi ikut dikirim ke backend saat disimpan
-      const response = await axios.put('http://localhost:5000/api/profil/video', {
+      const response = await axios.put('https://sisdesa.alwaysdata.net/api/profil/video', {
         url_embed: urlEmbed,
         sejarah: sejarah,
         visi: visi,

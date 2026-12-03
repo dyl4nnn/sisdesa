@@ -52,7 +52,7 @@ export default function BerandaPage() {
     };
     
     const timestamp = new Date().getTime();
-    axios.get(`http://localhost:5000/api/profil/video?t=${timestamp}`)
+    axios.get(`https://sisdesa.alwaysdata.net/api/profil/video?t=${timestamp}`)
       .then((response) => {
         if (response.data) {
           setUrlPeta(response.data.url_peta || '')
@@ -78,7 +78,7 @@ export default function BerandaPage() {
             playsInline
             className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover scale-105"
           >
-            <source src="http://localhost:5000/uploads/hero-desa.mp4" type="video/mp4" />
+            <source src="https://sisdesa.alwaysdata.net/uploads/hero-desa.mp4" type="video/mp4" />
             Browser Anda tidak mendukung tag video.
           </video>
           <div className="absolute inset-0 bg-desa-950/45 backdrop-blur-[0.5px] z-10"></div>
@@ -173,7 +173,7 @@ export default function BerandaPage() {
               <div className={`h-32 bg-gradient-to-br ${THUMB_GRAD[i % 4]} flex items-center justify-center overflow-hidden`}>
                 {b.thumbnail?.startsWith('berita-') ? (
                   <img 
-                    src={`http://localhost:5000/uploads/${b.thumbnail}`} 
+                    src={`https://sisdesa.alwaysdata.net/uploads/${b.thumbnail}`} 
                     alt={b.judul} 
                     className="w-full h-full object-cover" 
                   />
@@ -207,7 +207,7 @@ export default function BerandaPage() {
                 <div className={`h-40 bg-gradient-to-br ${WISATA_GRAD[w.kategori] || 'from-slate-50 to-slate-100'} flex items-center justify-center overflow-hidden`}>
                   {w.foto ? (
                     <img 
-                      src={`http://localhost:5000/uploads/${w.foto}`} 
+                      src={`https://sisdesa.alwaysdata.net/uploads/${w.foto}`} 
                       alt={w.nama} 
                       className="w-full h-full object-cover" 
                     />
