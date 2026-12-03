@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply font-sans text-slate-700 bg-slate-100; }
+}
+
+@layer components {
+  .btn-primary   { @apply bg-desa-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-desa-800 transition-colors flex items-center gap-2; }
+  .btn-secondary { @apply bg-white text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-slate-50 transition-colors flex items-center gap-2; }
+  .btn-danger    { @apply bg-red-50 text-red-700 border border-red-200 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-red-100 transition-colors flex items-center gap-2; }
+  .input-field   { @apply w-full border border-slate-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-desa-500 focus:ring-2 focus:ring-desa-100 transition; }
+  .card          { @apply bg-white border border-slate-200 rounded-xl; }
+  .card-header   { @apply flex items-center justify-between px-4 py-3 border-b border-slate-100; }
+  .card-body     { @apply p-4; }
+  .badge-green   { @apply inline-block bg-desa-100 text-desa-800 text-xs font-semibold px-2 py-0.5 rounded-full; }
+  .badge-yellow  { @apply inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-0.5 rounded-full; }
+  .badge-red     { @apply inline-block bg-red-100 text-red-800 text-xs font-semibold px-2 py-0.5 rounded-full; }
+  .badge-blue    { @apply inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded-full; }
+  .badge-gray    { @apply inline-block bg-slate-100 text-slate-600 text-xs font-semibold px-2 py-0.5 rounded-full; }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-in { animation: slide-in 0.2s ease-out; }
+
